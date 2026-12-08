@@ -97,7 +97,6 @@ export default function HeroSection() {
               <div style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--ink-muted)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                 Today’s Progress
               </div>
-              <h3 style={{ margin: '2px 0 0', fontSize: '1.15rem' }}>Maya Lin</h3>
             </div>
             <span className="pill" style={{ background: 'var(--rose-soft)', color: '#E11D48', borderColor: '#FECDD3' }}>
               <Flame size={13} /> 14d Streak
