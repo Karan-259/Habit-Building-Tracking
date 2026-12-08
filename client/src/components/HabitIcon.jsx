@@ -1,0 +1,56 @@
+import {
+  Activity,
+  Award,
+  BookOpen,
+  Brain,
+  CheckCircle2,
+  Clock,
+  Code2,
+  Crown,
+  Droplets,
+  Dumbbell,
+  Flame,
+  Layers,
+  Palette,
+  Sparkles,
+  Sprout,
+  Target,
+  Zap,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  book: BookOpen,
+  '📚': BookOpen,
+  '📖': BookOpen,
+  code: Code2,
+  '💻': Code2,
+  droplets: Droplets,
+  '💧': Droplets,
+  dumbbell: Dumbbell,
+  '🏃‍♀️': Activity,
+  '🏃': Activity,
+  '🤸': Activity,
+  brain: Brain,
+  '🧘': Brain,
+  '🧠': Brain,
+  palette: Palette,
+  '🎨': Palette,
+  '✍️': Palette,
+  target: Target,
+  '🎯': Target,
+  zap: Zap,
+  '⚡': Zap,
+  clock: Clock,
+  flame: Flame,
+  '🔥': Flame,
+  '🌱': Sprout,
+  '🧱': Layers,
+  '✨': Sparkles,
+  '👑': Crown,
+  '💯': Award,
+};
+
+export default function HabitIcon({ icon, size = 18, color = 'currentColor' }) {
+  const IconComponent = ICON_MAP[icon] || CheckCircle2;
+  return <IconComponent size={size} color={color} strokeWidth={2} />;
+}
