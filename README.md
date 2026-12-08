@@ -49,20 +49,3 @@ npm run dev
 
 Open **http://localhost:5173/** in your browser.
 
-### Database Configuration
-The server automatically reads `server/.env` (if present) and falls back to `server/.env.example`:
-```env
-PORT=5000
-JWT_SECRET=your_secret_key
-MONGO_URI=mongodb+srv://<username>:<password>@<cluster-url>/
-CLIENT_ORIGIN=http://localhost:5173
-```
-
-## Verification Commands
-```bash
-# Run backend API & per-user isolation tests
-npm --prefix server test
-
-# Build frontend production bundle
-npm --prefix client run build
-```
