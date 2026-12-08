@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables (keep credentials private)
+.env
+.env.*
+.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage & caches
+coverage/
+.nyc_output/
+.cache/
+
+# Local MongoDB / temp files
+.mongo-data/
+tmp/
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
